@@ -1,11 +1,3 @@
-# Minicursos oferecidos e ministrantes 
-
-* Introdução ao Linux : Evandro Chagas Ribeiro da Rosa e Lucas Cavalcante de Sousa
-* Python : Tarcísio Eduardo Moreira Crocomo
-* GIT : Marcos Schead dos Santos
-* Javascript : Ranieri Schroeder Althoff
-* Acessibilidade na web : Michelle Jacinto Frasson e Lahana da Silva Lameira
-
 # Imagem ISO
 
 Pra a execução dos minicursos foi desenvolvido uma Imagem ISO com todas as ferramentas necessárias, com exceção do minicurso de Acessibilidade na web que sera tratado posteriormente.
@@ -49,6 +41,16 @@ Para que a imagem posa ser colocado no servido temos as seguintes restrições:
 * As unidades armazenamento secundária dos computadores não podem ser montadas.   
 
 ## Criação da imagem
+
+Para criação da ISO é necessário Arch Linux x64 com o pacote archiso. É recomendado que todo processo de criação da ISO seja feito em root. Essa secção não tem o intuito de ser um tutorial completo de como recriar a ISO da SECCOM, mas sim de apresentar os principais pontos.
+
+Todos os passos serão feitos dentro do diretório seccom_os
+
+* Copia os arquivos base necessários ```# cp -r /usr/share/archiso/configs/releng/* .``` 
+* Como a ISO sera apenas em x64 remova toda referencia a i686 ```sed -i 's/i686//g' build.sh```
+* Substitua ```systemctl set-default multi-user.target``` com ```systemctl set-default graphical.target```
+* ~~As configurações do Syslinux estão no diretório syslinux~~
+* Todos os pacotes, disponíveis no repositório oficial, devem ser colocados no arquivo ```packages.x86_64```
 
 ## Colocando a imagem na rede
 
