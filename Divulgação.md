@@ -1,5 +1,4 @@
 # Design
-
 ## Identidade Visual
 > Identidade visual é o conjunto de elementos formais que representa visualmente, e de forma sistematizada, um nome, ideia, produto, empresa, instituição ou serviço. Esse conjunto de elementos costuma ter como base o logotipo, um símbolo visual que se complementa nos códigos de cores, das tipografias, nos grafismos, em personagens, nas personalidades e outros componentes que reforçam o conceito a ser comunicado através dessa imagem como o Slogan ou Tag lines, que cumprem este papel. Resumidamente a Identidade Visual é a imagem ampliada da marca. [-Wikipédia](https://pt.wikipedia.org/wiki/Identidade_visual)
 
@@ -20,9 +19,14 @@ Entretanto, algumas ferramentas úteis são:
 
 No caso de encontrar algum arquivo que não seja compatível com a ferramenta que está usando, é possível convertê-lo, inclusive através de um [conversor online](https://cloudconvert.com/).
 
+# Armazenamento
+Para diminuir as chances de perder todos os arquivos é ~~extremamente aconselhável~~ obrigatório armazenar todos os arquivos produzidos no Google Drive da SECCOM.
 
-# Responsabilidades
-- Criação 
+# Responsabilidades da Equipe de Divulgação
+- Manter as informações do site da SECCOM e redes sociais atualizadas;
+- Criar material para divulgação em redes sociais;
+- Criar a camiseta da organização;
+- Criar material de divulgação físico (posters, brochures, agenda de atividades, etc).
 
 ***
 
@@ -30,4 +34,4 @@ No caso de encontrar algum arquivo que não seja compatível com a ferramenta qu
 - Fique atento aos pré-requisitos (para fazer uma agenda de atividades é preciso ter todos os horários das atividades definidos, por exemplo);
 - O trabalho da equipe de divulgação costuma crescer nos meses próximos da semana acadêmica;
 - Use vetores sempre que puder **:)**;
-- É importante divulgar as empresas participantes da SECCOM, 
+- É importante divulgar as empresas participantes da SECCOM, principalmente em redes sociais.
