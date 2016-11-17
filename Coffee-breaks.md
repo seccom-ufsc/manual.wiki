@@ -6,7 +6,8 @@
 ##Organização do espaço
     - Levar mesas (se precisar) no primeiro dia da SECCOM e antes da primeira palestra
     - Começar a organizar os coffe breaks do dia ao menos 30 minutos antes
-    - Levar os refrigerantes no começo da organização e servir apenas 5 minutos antes do fim da palestra
+    - Levar os refrigerantes no começo da organização do coffee break
+    - Servir os refrigerantes apenas 5 minutos antes do fim da palestra
     - Levar copos, guardanapo e sacos de lixo
     - Ter ao menos uma pessoa esperando pelos salgados com o dinheiro
 
