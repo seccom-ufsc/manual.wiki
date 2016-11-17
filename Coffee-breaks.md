@@ -14,6 +14,6 @@
 ##Pagamento
     - Sacar o dinheiro para o pagamento dos coffee breaks do dia antes do início das palestras
     - Fazer o pagamento assim que receber os salgados
-    - Caso a empresa queira pagar diretamente deve-se passar os dados nescessários
+    - Caso a empresa queira pagar diretamente deve-se passar os dados (conta, valor) nescessários 
     - Caso a empresa queira usar um serviço de coffee break próprio devemos assistir na oraganização e com as informações nescessárias 
     - Pedir notas fiscais para cada coffee
