@@ -1,6 +1,7 @@
 ##Contatos
     - Entrar em contato com empresas e requisitar preços e se entregam no local
-    - Fazer pedido com no mínimo uma semana de antecedencia e pedir as entregas para no mínimo 15 minutos antes do coffee
+    - Fazer pedido com no mínimo uma semana de antecedencia 
+    - Pedir as entregas para no mínimo 15 minutos antes do coffee
 
 ##Organização do espaço
     - Levar mesas (se precisar) no primeiro dia da SECCOM e antes da primeira palestra
