@@ -1,6 +1,10 @@
 placeholder
 ## Formulação de E-mails
+ Templates de E-mails são muito importante, facilitam na hora de enviar e padronizam, reduzindo o empenho e o desespero na hora de ter que enviar um e-mail de contato para algum palestrante ou empresa. Cade e-mail desse tipo tem de ser composto com pelo menos os seguintes pontos:
+ - Introdução ao evento: Informa o que evento é, sua importância e historia
+ - Informação do local e data: Para melhor situar quem se esta contatando
+ - Breve propaganda: Informações para convencer o contatado que é uma boa ideia participar da SECCOM
+ - Informações referentes ao contato: Se for palestrante, incluir informações sobre a palestra, temas esperados e similares. No caso de empresas, pacotes, benefícios e valores de patrocínios.
 
 ## Obtendo Contatos
-
-## Empresas e financiamento
+ RIP cannot predict method
