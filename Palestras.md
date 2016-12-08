@@ -1,5 +1,3 @@
-placeholder
-
 ## Introduções
  É de grande importância uma introdução antes de cada palestra e no inicio de cada dia e, possivelmente de cada bloco (mencionando as palestras do dia). Para facilitar na hora, é recomendado ter o material impresso. Para a introdução do dia é importante incluir uma introdução ao dia (com boa tarde, ola), as palestras e atividades do dia, ja incluindo os palestrantes do primeiro bloco e por ultimo passar qualquer aviso que surgiu de ultima hora.
  Quanto a introdução de palestras é interessante mencionar a formação do palestrante e um pouco do que o indivíduo trabalha, mencionando alguns pontos importantes (short bio).
