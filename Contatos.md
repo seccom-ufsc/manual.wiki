@@ -7,4 +7,4 @@
  Também é importante ser formal, agradável e de aparência especifica (como se o e-mail fosse direcionado e com atenção total ao contatado), isto pode ser difícil e sútil mas geralmente faz a diferença. Todos gostam de ser especiais.
 
 ## Obtendo Contatos
- RIP cannot predict method
+ Os contatos foram obtidos atraves de sugestoes de temas e de quem apresentar. O contato com empresas foi similar mas com grande suporte do CALICO.
