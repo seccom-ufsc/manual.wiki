@@ -1,6 +1,6 @@
 # Imagem ISO
 
-Para a execução dos minicursos foi desenvolvido uma Imagem ISO com todas as ferramentas necessárias, com exceção do minicurso de Acessibilidade na web que sera tratado posteriormente.
+Para a execução dos minicursos foi desenvolvido uma Imagem ISO com todas as ferramentas necessárias.
 A ISO foi desenvolvida utilizando a ferramenta [Archiso](https://wiki.archlinux.org/index.php/archiso)
 
 # Especificações gerais da ISO
@@ -48,7 +48,7 @@ Todos os passos serão feitos dentro do diretório seccom_os
 
 * Copia os arquivos base necessários ```cp -r /usr/share/archiso/configs/releng/* .``` 
 * Como a ISO sera apenas em x64 remova toda referencia a i686 ```sed -i 's/i686//g' build.sh```
-* Substitua ```systemctl set-default multi-user.target``` com ```systemctl set-default graphical.target```
+* Substitua ```systemctl set-default multi-user.target``` com ```systemctl set-default graphical.target``` em ```airootfs/root/customize_airootfs.sh```
 * ~~As configurações do Syslinux estão no diretório syslinux~~
 * Todos os pacotes, disponíveis no repositório oficial, devem ser colocados no arquivo ```packages.x86_64```
 * O arquivo ```airootfs/root/customize_airootfs.sh``` será executado automaticamente no final da criação da ISO. Considere que até o momento antes da execução desse script a ISO seja uma instalação fresca do Arch apenas com os pacotes presentes em ```packages.x86_64```, e o script configure tudo que for necessário como: usuários, login manager, instalar pacotes do AUR etc.
@@ -59,6 +59,13 @@ O código para a criação da ISO da SECCOM 2016 esta disponível no GitLab [eva
 
 ## Colocando a imagem na rede
 
-### Problema de computabilidade
+Com a ISO pronta e testada, em VMs e mídia bootavel, podemos coloca-la na SeTIC. Para isso entramos em contato com o Alexandre pelo e-mail rede.ine@contato.ufsc.br, ele sempre esteve disposto em ajudar em questões relacionadas a hospedagem da ISO no servidor ~~,não em relação a criar a ISO, isso não é da responsabilidade dele~~. Então se a ISO cumprir com as restrições da SeTIC apenas mandamos um e-mail para ele solicitando que coloque a imagem no servidor. 
 
-# Certificados 
+### Problema de compatibilidade
+
+Inicialmente a imagem não carregava em um modelo especifico de computador, ~~os all in one mais novos da Lenovo,~~ devido a algum driver especifico, porem esse problema foi detectado muito em cima da hora e não pode ser solucionado de uma maneira eficaz, mas foi solucionado de uma maneira ingenua. Já existia uma ISO criada para a OBI na rede, e ela funcionava perfeitamente, então pegamos todos os pacotes dela e colocamos na ISO da SECCOM. ~~Testem antes, não façam isso denovo.~~
+
+# Certificados
+
+Apos a o evento é gerado certificados de participação dos minicursos para os ministrantes e participante,  
+##
