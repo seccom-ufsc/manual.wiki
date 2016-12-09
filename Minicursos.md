@@ -67,5 +67,18 @@ Inicialmente a imagem não carregava em um modelo especifico de computador, ~~os
 
 # Certificados
 
-Apos a o evento é gerado certificados de participação dos minicursos para os ministrantes e participante,  
-##
+Apos o evento é gerado certificados para os participantes e ministrante dos minicursos, os certificados são autenticados pela PROPESQ [online](http://www.certificado.prpe.ufsc.br/autentica.php).
+Para isso é necessário das seguintes informações:
+* Referentes ao minicurso:
+    * Titulo
+    * Tópicos abordado
+    * Carga horária 
+    * Nome e CPF ou número do passaporte do ministrante
+* Referentes aos participantes
+    * Nome
+    * CPF ou numero do passaporte
+
+Essa informações são passadas para a tutora que é responsável por gerar esses certificados. ~~No manual fica bem claro que isso não deve ser feito por um bolsista.~~ Todas as informações estão especificadas no [Manual do Coordenador](http://www.certificado.prpe.ufsc.br/manual-do-coordenador.pdf)
+
+É recomendado coletar as informações referentes aos participantes no momento da inscrição.
+
