@@ -1,15 +1,36 @@
 ## Formulação de E-mails
- Templates de E-mails são muito importante, facilitam na hora de enviar e padronizam, reduzindo o empenho e o desespero na hora de ter que enviar um e-mail de contato para algum palestrante ou empresa. Cade e-mail desse tipo tem de ser composto com pelo menos os seguintes pontos:
- - Introdução ao evento: Informa o que evento é, sua importância e historia
- - Informação do local e data: Para melhor situar quem se esta contatando
- - Breve propaganda: Informações para convencer o contatado que é uma boa ideia participar da SECCOM
- - Informações referentes ao contato: Se for palestrante, incluir informações sobre a palestra, temas esperados e similares. No caso de empresas, pacotes, benefícios e valores de patrocínios.
- Também é importante ser formal, agradável e de aparência especifica (como se o e-mail fosse direcionado e com atenção total ao contatado), isto pode ser difícil e sútil mas geralmente faz a diferença. Todos gostam de ser especiais.
+ Templates de E-mails são muito importantes. Estabelecer um padrão facilita o envio e reduz o empenho na hora de contatar algum palestrante ou empresa.
+ Além disso, é importante ser formal, agradável e de aparência específica (como se o e-mail fosse direcionado e com atenção total ao contatado), isto pode ser difícil e sutil, mas geralmente faz a diferença. Todos gostam de ser especiais.
 
-## Recebendo E-mails
+### Convite
+Nesse e-mail mostramos nosso interesse na participação do palestrante e empresa
+ - Introdução ao evento: Informa o que evento é, sua importância e história
+ - Informação do local e data: Para melhor situar quem se está contatando
+ - Breve propaganda: Informações para convencer o contatado que é uma boa ideia participar da SECCOM
+
+#### Empresas
+ - Informar pacotes, incluindo seus benefícios e valores de patrocínios.
+
+#### Palestrantes
+ - Informar temas esperados.
+
+### Solicitando Informações
+Nesse ponto, o palestrante ou empresa já aceitou participar da SECCOM
+
+ - Incluir informações sobre como as palestra são estruturadas
+ - Pedir disponibilidade de horário do palestrante no decorrer da semana
+ - Pedir foto do palestrante
+ - Pedir mini-bio do palestrante
+ - Pedir titulo da palestra
+ - Pedir resumo da palestra
+
+#### Empresas
+ - Pedir Logo, e caderno de uso dela caso necessário
+
+## Respondendo E-mails
   Para aumentar a conexão com os participantes, é interessante:
  - O retorno rápido dos emails, o que demonstra atenção para com eles.
- - Emails de confirmação, o que deixam os participantes tranquilos com relação a comunicação.
+ - Emails de confirmação, o que deixam os participantes tranquilos com relação à comunicação.
 
 ## Obtendo Contatos
  Os contatos foram obtidos através de sugestões de temas e de quem apresentar. O contato com empresas foi similar mas com grande suporte do CALICO.
