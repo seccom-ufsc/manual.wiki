@@ -1,12 +1,33 @@
+# Responsabilidades da Equipe de Divulgação
+## Facebook
+- Posts de divulgação das empresas
+- Posts de notícias (abertura de inscrições de minicursos, início do evento)
+
+## Site
+- Atualizar informações dos palestrantes
+- Atualizar cronograma
+
+## Material gráfico
+- Camisetas
+- Flyers
+- Agenda de atividades
+- Cartazes
+- Banners
+- Backdrop (se contratado)
+- Stands para feira empresarial (se contratado)
+- Fazer o orçamento de cada item e repassar para o Financeiro
+
+## Geral
+- Criar o documento de patrocínios para as  empresas
+- Levantar os dados de presença para estatísticas e divulgação para os anos posteriores
+
 # Design
 ## Identidade Visual
-> Identidade visual é o conjunto de elementos formais que representa visualmente, e de forma sistematizada, um nome, ideia, produto, empresa, instituição ou serviço. Esse conjunto de elementos costuma ter como base o logotipo, um símbolo visual que se complementa nos códigos de cores, das tipografias, nos grafismos, em personagens, nas personalidades e outros componentes que reforçam o conceito a ser comunicado através dessa imagem como o Slogan ou Tag lines, que cumprem este papel. Resumidamente a Identidade Visual é a imagem ampliada da marca. [-Wikipédia](https://pt.wikipedia.org/wiki/Identidade_visual)
-
-Como não é de costume ter pessoas com experiência em design na organização da SECCOM, esse departamento tem sido tratado de acordo com a experiência dos responsáveis até então. Entretanto, reconhecemos a importância de manter uma identidade visual para o evento. A SECCOM já possui um logo e a arte de 2016 tentou manter uma coerência no estilo entre os materiais produzidos. A ideia geral é mudar o visual a cada edição para não ficar sempre a mesma coisa, mas sem perder os elementos que definem a imagem da SECCOM.
+Como não é de costume ter pessoas com experiência em design na organização da SECCOM, esse departamento tem sido tratado de acordo com a experiência dos responsáveis até então. Entretanto, reconhecemos a importância de manter uma identidade visual para o evento. A SECCOM já possui um logo e a arte de 2016 e 2017 tentou manter uma coerência no estilo entre os materiais produzidos. A ideia geral é mudar o visual a cada edição para não ficar sempre a mesma coisa, mas sem perder os elementos que definem a imagem da SECCOM.
 
 * Ainda não existe um manual de identidade visual da SECCOM, mas é uma boa ideia tê-lo.
 
-> Essa seção ficou bem vaga, um manual de identidade visual seria uma maneira mais sistemática de apresentar essas informações e guidelines de como criar uma arte coerente. Infelizmente não tenho experiência e conhecimento em design para fazê-lo no momento. Em todos dos casos, procure algum material para se inspirar (principalmente de edições passadas) e no caso de dúvida, peça a opinião de seus colegas. 
+> Essa seção ficou bem vaga. Um manual de identidade visual seria uma maneira mais sistemática de apresentar essas informações e guidelines de como criar uma arte coerente. Infelizmente não tenho experiência e conhecimento em design para fazê-lo no momento. Em todos dos casos, procure algum material para se inspirar (principalmente de edições passadas) ou de outros eventos e, no caso de dúvida, peça a opinião de seus colegas. 
 
 ## Ferramentas
 Não cabe ao manual definir quais ferramentas devem ser ultilizadas, visto que isso depende da experiência da equipe, disponibilidade do software, etc.
@@ -19,18 +40,15 @@ Entretanto, algumas ferramentas úteis são:
 
 **Independente das ferramentas ultilizadas, evite salvar seus arquivos ultilizando formatos proprietários. Por exemplo, ultilize o formato `.svg` ao invés de `.ai` ou `.cdr`. Isso aumenta a chances de seu arquivo ser compatível com outras ferramentas.**
 
-No caso de encontrar algum arquivo que não seja compatível com a ferramenta que está usando, é possível convertê-lo, inclusive através de um [conversor online](https://cloudconvert.com/).
+No caso de encontrar algum arquivo que não seja compatível com a ferramenta que está usando, é possível convertê-lo, inclusive através de um [conversor online](https://cloudconvert.com/). **Isso pode gerar alguns bugs visuais.**
+
+### Treinamento
+Além de decidir quais ferramentas serão usadas, é importante que ocorrão sessões de treinamento para instalação e uso dessas ferramentas. Reunindo o grupo fisicamente e auxiliando na configuração das ferramentas e uso básico de suas funcionalidades. **No mínimo duas pessoas devem estar familiarizadas com as ferramentas.**
 
 # Armazenamento
 Para diminuir as chances de perder todos os arquivos é ~~extremamente aconselhável~~ obrigatório armazenar todos os arquivos produzidos no Google Drive da SECCOM de forma organizada. Deixe no drive também as fontes ultilizadas para facilitar a instalação.
 
-# Responsabilidades da Equipe de Divulgação
-- Manter as informações do site da SECCOM e redes sociais atualizadas;
-- Criar material para divulgação em redes sociais;
-- Criar a camiseta da organização e para o público (se for o caso);
-- Criar material de divulgação físico (posters, brochures, agenda de atividades, etc);
-- Fazer o orçamento de qualquer material de divulgação e repassar para o Financeiro.
-
+A árvore de arquivos da edição 2017 no Google Drive ficou bem organizada (fora algumas correrias de última hora).
 ***
 
 # Dicas:
