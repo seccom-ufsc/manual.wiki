@@ -49,6 +49,11 @@ Além de decidir quais ferramentas serão usadas, é importante que ocorrão ses
 Para diminuir as chances de perder todos os arquivos é ~~extremamente aconselhável~~ obrigatório armazenar todos os arquivos produzidos no Google Drive da SECCOM de forma organizada. Deixe no drive também as fontes ultilizadas para facilitar a instalação.
 
 A árvore de arquivos da edição 2017 no Google Drive ficou bem organizada (fora algumas correrias de última hora).
+
+# Trello
+Após a definição das responsabilidades, liste tudo no Trello e **mantenha-o atualizado**.
+Dica: Cartões no trello sem responsável não são realizados.
+
 ***
 
 # Dicas:
