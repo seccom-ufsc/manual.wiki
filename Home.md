@@ -1,5 +1,5 @@
-Manual PET Computação - UFSC
-============================
+Manual da SECCOM
+================
 
 Então você quer fazer sua edição da SECCOM ser perfeita e zero stress?
 
