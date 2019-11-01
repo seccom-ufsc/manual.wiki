@@ -9,5 +9,5 @@ você!
 Índice
 ------
 
-Clique [aqui](https://gitlab.com/seccom-ufsc/manual/wikis/pages) para acessar o
+Clique [aqui](https://github.com/seccom-ufsc/manual/wikis/pages) para acessar o
 índice.
