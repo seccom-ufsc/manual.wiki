@@ -14,3 +14,15 @@ Até a edição 2018, todas as SECCOMs foram organizadas pelo PET - Computação
 independente, sendo criada por membros recomendados pelo CALICO e CASIN, tendo
 ainda membros do PET participando como _staffs_.
 
+O Drive da SECCOM
+-----------------
+
+Desde 2015 temos um GoogleDrive da SECCOM, contendo:
+- Documentos;
+- Fotos do evento;
+- Formulários de inscrição/submissão de palestras ou minicursos/feedback;
+- Materiais de marketing (divulgação);
+- Outros materiais que venham a ser úteis eventualmente.
+
+Ele está no e-mail seccom.ufsc@gmail.com. Peça à organização do ano anterior
+para ter acesso. :)
