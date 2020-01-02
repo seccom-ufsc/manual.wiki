@@ -81,8 +81,37 @@ Para aumentar a conexão com os participantes, é interessante:
 Obtendo Contatos
 ----------------
 
-Os contatos foram obtidos através de sugestões de temas e de quem apresentar.
-O contato com empresas foi similar mas com grande suporte do CALICO.
+
+Uma das questões mais complicadas dos contatos é _como_ obter contatos,
+especialmente quando se está na graduação (já que é um período em que não se
+conhece muito dos profissionais da área). Então, para ajudar...
+
+Medidas **efetivas**:
+- Conhecer as comunidades, como PythonFloripa (https://t.me/pythonfloripa),
+  DataScience Floripa (https://dsfloripa) e CriptoFriday
+  (https://t.me/crypt0friday). Algumas entidades bem relevantes nacionalmente
+  participam deles (como, por exemplo, Mário Sérgio e Melissa Weber Mendonça) e
+  são ótimas formas de contatos (e palestrantes/keynotes em potencial);
+- Participar de Meetups (veja no https://meetup.com os de tecnologia em
+  Florianópolis) e conversar com os participantes (em Coffee-breaks ou em bares
+  pós-meetup - mesmo que você não vá beber, mas pelo menos para conversar e
+  conhecer);
+- Contatar diretamente as pessoas;
+- Ser _"ousado"_ quanto a pessoas para chamar (i.e. não ter medo de chamar
+  pessoas relevantes nacional e/ou internacionalmente). Na SECCOM 2019 isso nos
+  possibilitou chamar personalidades como Jon Maddog Hall e Álvaro "Turicas"
+  Justen (que aceitaram vir);
+- Alinhado ao item anterior: conhecer iniciativas brasileiras fortes, como a
+  equipe de mantenedores do projeto [Serenata de Amor](https://serenata.ai/).
+
+Medidas **não-efetivas**:
+- Criar anúncios muito abertos (como um post no Facebook de "procuramos
+  palestrantes!"): há pouquíssimo engajamento (leia-se: geralmente **não há**
+  engajamento algum), possivelmente por uma visão de "distância" por parte de
+  quem vê os anúncios;
+- Pedir palestrantes aleatoriamente (ex: enviar e-mail para uma entidade
+  perguntando "vocês tem alguém para palestrar?" - se for o caso, chame _a
+  entidade em si_ para palestrar, e aí sim eles poderão indicar alguém).
 
 Tarefas
 -------
