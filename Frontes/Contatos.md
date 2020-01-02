@@ -6,6 +6,8 @@ SECCOM - Contatos
 
 - [Sobre](#sobre)
 - [Dicas Gerais](#dicas-gerais)
+- [Respondendo E-mails](#respondendo-e-mails)
+- [Obtendo Contatos](#obtendo-contatos)
 - [Tarefas](#tarefas)
 - [How To](#how-to)
 - [E-mails (templates)](#e-mails-templates)
@@ -66,7 +68,8 @@ mandar mais uma mensagem e:
 
 - Pedir Logo e manual de uso da Logo (caso exista).
 
-## Respondendo E-mails
+Respondendo E-mails
+-------------------
 
 Para aumentar a conexão com os participantes, é interessante:
 - O retorno rápido dos emails, o que demonstra atenção para com eles;
@@ -75,7 +78,8 @@ Para aumentar a conexão com os participantes, é interessante:
 - Emails de confirmação, o que deixam os participantes tranquilos com relação à
   comunicação.
 
-## Obtendo Contatos
+Obtendo Contatos
+----------------
 
 Os contatos foram obtidos através de sugestões de temas e de quem apresentar.
 O contato com empresas foi similar mas com grande suporte do CALICO.
