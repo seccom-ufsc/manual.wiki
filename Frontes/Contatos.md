@@ -1,6 +1,15 @@
 SECCOM - Contatos
 ==========================
 
+Índice Rápido
+-------------
+
+- [Sobre](#sobre)
+- [Dicas Gerais](#dicas-gerais)
+- [Tarefas](#tarefas)
+- [How To](#how-to)
+- [E-mails (templates)](#e-mails-templates)
+
 Sobre
 -----
 
@@ -71,8 +80,8 @@ Para aumentar a conexão com os participantes, é interessante:
 Os contatos foram obtidos através de sugestões de temas e de quem apresentar.
 O contato com empresas foi similar mas com grande suporte do CALICO.
 
-Checklist
----------
+Tarefas
+-------
 
 Dica: Copie a _checklist_ que você irá atuar para o seu
 [diário](https://gitlab.com/petcomp-ufsc/diario).
