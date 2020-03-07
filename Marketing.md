@@ -12,8 +12,8 @@ ministrantes e empresas estejam entregues não mais do que duas semanas antes da
 semana. Lidar com material de divulgação quando as informaçẽos estão atrasadas
 é **complicado**, visto que tem tempo para fabricar as artes, avaliá-las com
 toda a comissão junto, preencher as informações nelas, poder imprimir, escrever
-textos dos posts (e publicá-los), e por aí vai. E, infelizmente, o histórico é
-- às vezes por culpa da comissão, às vezes por culpa de entidades não
+textos dos posts (e publicá-los), e por aí vai. E, infelizmente, o histórico é -
+às vezes por culpa da comissão, às vezes por culpa de entidades não
 relacionadas - as informações atrasarem.
 
 A ideia é que toda divulgação e tarefas relacionadas fiquem por parte do
