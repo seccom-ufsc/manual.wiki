@@ -84,5 +84,6 @@ contatos estão nas páginas da UFSC deles).
 
 - Na página de [serviços gráficos](https://iu.ufsc.br/servicos-graficos/) estão
   listadas os tipos de artes que eles imprimem.
-- Há também uma página de [formatos e arquivos] que eles trabalham
-  (https://iu.ufsc.br/2013/11/12/formatos-e-arquivos/).
+- Há também uma página de [formatos e
+  arquivos](https://iu.ufsc.br/2013/11/12/formatos-e-arquivos/) que eles
+  trabalham
