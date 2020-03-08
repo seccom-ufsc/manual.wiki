@@ -44,6 +44,9 @@ Artes impressas:
 - [ ] Cartaz (para colar nas paredes do RU, quadros de divulgação, etc.);
 - [ ] Folder com a programação.
 
+Outras:
+- [ ] Camisetas.
+
 ### Páginas/Canais de comunicação
 
 _**TODO**_ (#5).
