@@ -47,9 +47,26 @@ Artes impressas:
 Outras:
 - [ ] Camisetas.
 
-### Páginas/Canais de comunicação
+### Páginas/Canais de divulgação
 
-_**TODO**_ (#5).
+- Facebook: https://fb.com/seccom.ufsc
+- Telegram: https://t.me/seccomufsc
+
+No Facebook, você pode ver quem é dono atual da página indo em "Sobre" ->
+"Membros da Equipe" (na coluna à direita). Se não tiver, veja se há na
+[documentação do facebook](https://www.facebook.com/help/1318804834897643).
+
+Se você for ficar responsável pela página, veja quem é o membro atual e peça-o
+para adicioná-lo como membro da equipe. Não tem muito problema deixar membros
+antigos ainda gerenciando a página (afinal é possível ver qual admin fez qual
+ação/postou o que, e alguém trabalhando na SECCOM é duvidoso que vá sabotar),
+então pode ser interessante ter um membro como _"backup"_ para caso - por seja
+lá qual for o motivo - se perca contato com o membro atual e a página fique num
+limbo eterno.
+
+No Telegram, é questão de ver a CO do ano anterior mesmo (potencialmente será a
+mesma pessoa que gerenciou a página do Facebook), mas o processo é o mesmo:
+conversar com quem está mantendo o canal e pedir para ser adicionado.
 
 
 Arte impressa
