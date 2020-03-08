@@ -1,6 +1,22 @@
 Marketing
 =========
 
+Índice
+------
+
+1. [Geral](#geral)
+   1. [Ideia deste Front](#ideia-deste-front)
+   2. [Artes a serem produzidas](#artes-a-serem-produzidas)
+   3. [Páginas/Canais de Divulgação](#p%C3%A1ginascanais-de-divulga%C3%A7%C3%A3o)
+2. [Arte Impressa](#arte-impressa)
+   1. [Onde imprimir](#onde-imprimir)
+      1. [Imprensa Universitária](#imprensa-universit%C3%A1ria)
+3. [Ferramentas](#ferramentas)
+   1. [Inkscape](#inkscape)
+      1. [Fazendo desenhos com curvas](#fazendo-desenhos-com-curvas)
+      2. [Adicionado preenchimento à forma](#adicionando-preenchimento-%C3%A0-forma)
+      3. [Editando a curva](#editando-a-curva)
+
 Geral
 -----
 
@@ -30,6 +46,7 @@ Então sejam criativos, brinquem com ideias, vejam os modelos das SECCOMs
 anteriores, apresentem suas ideias aos outros membros da comissão, divirtam-se!
 
 ### Artes a serem produzidas
+
 > **Dica:** Copie a lista abaixo e crie uma issue com ela.
 
 Artes digitais:
@@ -110,7 +127,7 @@ desenho interessante, como o do Capture The Flag da SECCOM 2019, feito em uma
 Para quem está acostumado com Corel talvez pareça estranho de primeira, mas
 brinque um pouco, por exemplo...
 
-### Fazendo desenhos com curvas:
+#### Fazendo desenhos com curvas:
 
 - Tecle `Shift+F6`;
 - Clique em um ponto do _canvas_;
