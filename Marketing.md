@@ -76,8 +76,13 @@ Arte impressa
 
 #### Imprensa Universitária
 
-_**TODO**_ (#5).
+A imprensa universitária é bem conveniente, já que é material da universidade
+para a universidade, porém precisa ver de alguém pagar. Para isso, é possível
+ver com o CTC ou o INE se eles conseguem bancar ao menos parte das artes (ou
+seja, envie um e-mail à/ao chefe do centro ou do departamento perguntando - os
+contatos estão nas páginas da UFSC deles).
 
-#### CTC ou Departamento
-
-_**TODO**_ (#5).
+- Na página de [serviços gráficos](https://iu.ufsc.br/servicos-graficos/) estão
+  listadas os tipos de artes que eles imprimem.
+- Há também uma página de [formatos e arquivos] que eles trabalham
+  (https://iu.ufsc.br/2013/11/12/formatos-e-arquivos/).
