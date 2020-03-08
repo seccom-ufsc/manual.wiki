@@ -86,4 +86,52 @@ contatos estão nas páginas da UFSC deles).
   listadas os tipos de artes que eles imprimem.
 - Há também uma página de [formatos e
   arquivos](https://iu.ufsc.br/2013/11/12/formatos-e-arquivos/) que eles
-  trabalham
+  trabalham.
+
+Ferramentas
+-----------
+
+Primeiro de tudo: busque qualidade, ou seja...faça as arte utilizando um
+**programa de desenho vetorial**. Nada de GIMP/Photoshop, por mais que eles não
+sejam programas ruins: eles não servem para desenho vetorial, e sim desenhos
+_bitmapped_. Isso significa que eles não vão se adaptar bem a trocas de
+tamanho/resolução, não vão ser tão precisos em algoritmos de anti-aliasing, e
+não vão guardar informações da estrutura das suas imagens vetoriais (ou vão
+tornar o gerenciamento delas mais difícil do que precisaria - coisa que um
+desenho vetorizado facilita muito).
+
+### Inkscape
+
+É recomendado fortemente utilizar o Inkscape: não somente ele é de graça, como
+faz um bom trabalho. Conhecendo alguns poucos comandos já é possível fazer um
+desenho interessante, como o do Capture The Flag da SECCOM 2019, feito em uma
+única noite: https://www.facebook.com/seccom.ufsc/posts/2550502768303433.
+
+Para quem está acostumado com Corel talvez pareça estranho de primeira, mas
+brinque um pouco, por exemplo...
+
+### Fazendo desenhos com curvas:
+
+- Tecle `Shift+F6`;
+- Clique em um ponto do _canvas_;
+- Clique **e, sem soltar o botão do mouse, arraste** em outro ponto;
+- Faça isso o quanto quiser;
+- Clique com o botão direito quando tiver terminado seu desenho cheio de
+  curvas.
+
+E pronto, você acaba de criar uma forma geométrica feita de curvas de Bezier
+simples.
+
+#### Adicionando preenchimento à forma
+
+Selecione ela e:
+- `Ctrl+Shift+F` para abrir a janela de preenchimento;
+- Na aba "Fill", clique no quadrado _"plano"_ (_"Flat color"_);
+- Pronto, agora você preencheu a sua forma geométrica!
+
+#### Editando a curva
+
+Se precisar editar os nós (i.e. os diferentes pontos que você clicou para fazer
+sua forma geométrica, tecle F2 e clique em qualquer um dos pontos (talvez você
+precise selecionar a forma antes). Perceba que você também pode, assim, editar
+o grau de curvatura de entrada e de saída delas.
