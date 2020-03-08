@@ -30,8 +30,19 @@ Então sejam criativos, brinquem com ideias, vejam os modelos das SECCOMs
 anteriores, apresentem suas ideias aos outros membros da comissão, divirtam-se!
 
 ### Artes a serem produzidas
+> **Dica:** Copie a lista abaixo e crie uma issue com ela.
 
-_**TODO**_ (#5).
+Artes digitais:
+- [ ] Modelos de post para facebook:
+  - [ ] Posts de avisos gerais;
+  - [ ] Posts de palestrante/ministrante confirmados;
+  - [ ] Posts de empresa patrocinadora confirmada;
+  - [ ] Posts de atrações (CTF, Maratona, etc.).
+
+Artes impressas:
+- [ ] Banner;
+- [ ] Cartaz (para colar nas paredes do RU, quadros de divulgação, etc.);
+- [ ] Folder com a programação.
 
 ### Páginas/Canais de comunicação
 
