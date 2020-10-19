@@ -17,3 +17,7 @@ Manual da SECCOM
 - [Financeiro](Financeiro)
 - [Infraestrutura](Infraestrutura)
 - [Marketing](Marketing)
+
+##### 📚 Relatórios
+
+- [SECCOM 2020](Relatório-SECCOM-2020)
