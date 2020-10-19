@@ -87,3 +87,31 @@ Chamar nova CO em abril.
 
 - João Vitor Maia
 - Pedir para o CALICO (próxima reunião do CALICO)
+
+--------------------------------------------------------------------------
+
+Informações do evento
+=====================
+
+O evento
+--------
+
+Descrição
+A SECCOM é um evento acadêmico que visa incrementar a experiência universitária
+das graduações em Ciência da Computação e Sistemas de Informação, trazendo
+palestras e oficinas de conteúdos além dos vistos durante a graduação. Esta
+edição será online e ocorrerá nos dias 5 a 9 de Outubro, com seus eventos
+ocorrendo majoritariamente no período da tarde.
+
+Tema
+----
+
+Com a pandemia, fica mais do que evidente a necessidade de investimento público
+em ciência e divulgação científica, seja para combater redes de desinformação
+quanto para propor soluções para as mais variadas questões humanas e
+tecnológicas. Nesse sentido, a edição 2020 da SECCOM se dará em torno da
+importância da Ciência como um todo, da Ciência da Computação, e do uso
+consciente/correto de dados para processamento. Esta edição será também uma
+homenagem a John Conway, um dos matemáticos cientistas mais carismáticos e
+importantes do mundo contemporâneo, que pesquisou e popularizou a teoria de
+Autômatos Celulares e o qual infelizmente perdemos para a Covid-19.
