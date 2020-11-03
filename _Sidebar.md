@@ -21,3 +21,4 @@ Manual da SECCOM
 ##### 📚 Relatórios
 
 - [SECCOM 2020](Relatório-SECCOM-2020)
+- [SECCOM 2019](Relatório-SECCOM-2019)
