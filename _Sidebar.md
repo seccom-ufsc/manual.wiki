@@ -18,6 +18,10 @@ Manual da SECCOM
 - [Infraestrutura](Infraestrutura)
 - [Marketing](Marketing)
 
+##### 📚 Suporte geral
+
+- [Resolução de problemas](Relat%C3%B3rios-e-Resolu%C3%A7%C3%A3o-de-problemas)
+
 ##### 📚 Relatórios
 
 - [SECCOM 2020](Relatório-SECCOM-2020)
