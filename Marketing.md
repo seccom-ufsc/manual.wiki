@@ -23,24 +23,25 @@ Geral
 ### Ideia deste Front
 
 Este é, definitivamente, um dos fronts mais estressantes, então por favor seja
-cuidadoso com prazos: cobre dos contatos que as infos dos palestrantes,
+cuidadoso com prazos: cobre dos contatos que as informações dos palestrantes,
 ministrantes e empresas estejam entregues não mais do que duas semanas antes da
-semana. Lidar com material de divulgação quando as informaçẽos estão atrasadas
+semana. Lidar com material de divulgação quando as informações estão atrasadas
 é **complicado**, visto que tem tempo para fabricar as artes, avaliá-las com
 toda a comissão junto, preencher as informações nelas, poder imprimir, escrever
 textos dos posts (e publicá-los), e por aí vai. E, infelizmente, o histórico é -
 às vezes por culpa da comissão, às vezes por culpa de entidades não
 relacionadas - as informações atrasarem.
 
-A ideia é que toda divulgação e tarefas relacionadas fiquem por parte do
+A ideia é que toda divulgação e tarefas relacionadas fiquem por parte da comissão de
 Marketing, por exemplo:
 - Postar chamadas para animar as pessoas para o que terá na SECCOM;
 - Postar sobre algum palestrante/empresa/ministrante confirmado;
-- Definir qual será o tema (em termos de Design Gráfico) da SECCOM, ex: "este
+- Definir qual será o tema e identidade visual da SECCOM, ex: "este
   ano a arte imitará circuitos", "este ano terá um estilo que lembre jogos",
   "este ano faremos algo _flat_ usando pequenos cubinhos como detalhes", etc.
 - Modelar e desenhar as artes - ou ver com quem terceirizar essa parte
   (pagando, por favor! Valorize a profissão alheia);
+- Fazer as peças de divulgação físicas, como banners, posters e adesivos.
 
 Então sejam criativos, brinquem com ideias, vejam os modelos das SECCOMs
 anteriores, apresentem suas ideias aos outros membros da comissão, divirtam-se!
@@ -50,7 +51,7 @@ anteriores, apresentem suas ideias aos outros membros da comissão, divirtam-se!
 > **Dica:** Copie a lista abaixo e crie uma issue com ela.
 
 Artes digitais:
-- [ ] Modelos de post para facebook:
+- [ ] Modelos de post para Instagram:
   - [ ] Posts de avisos gerais;
   - [ ] Posts de palestrante/ministrante confirmados;
   - [ ] Posts de empresa patrocinadora confirmada;
@@ -60,31 +61,38 @@ Artes impressas:
 - [ ] Banner;
 - [ ] Cartaz (para colar nas paredes do RU, quadros de divulgação, etc.);
 - [ ] Folder com a programação.
+- [ ] Adesivos;
 
 Outras:
 - [ ] Camisetas.
 
 ### Páginas/Canais de divulgação
 
-- Facebook: https://fb.com/seccom.ufsc
-- Telegram: https://t.me/seccomufsc
+- Instagram: seccom.ufsc
+- LinkedIn: PET Computação - UFSC
+- Email: seccom.ufsc@gmail.com
 
-No Facebook, você pode ver quem é dono atual da página indo em "Sobre" ->
-"Membros da Equipe" (na coluna à direita). Se não tiver, veja se há na
-[documentação do facebook](https://www.facebook.com/help/1318804834897643).
+## Sobre as Redes Socias
 
-Se você for ficar responsável pela página, veja quem é o membro atual e peça-o
-para adicioná-lo como membro da equipe. Não tem muito problema deixar membros
-antigos ainda gerenciando a página (afinal é possível ver qual admin fez qual
-ação/postou o que, e alguém trabalhando na SECCOM é duvidoso que vá sabotar),
-então pode ser interessante ter um membro como _"backup"_ para caso - por seja
-lá qual for o motivo - se perca contato com o membro atual e a página fique num
-limbo eterno.
+### Instagram
 
-No Telegram, é questão de ver a CO do ano anterior mesmo (potencialmente será a
-mesma pessoa que gerenciou a página do Facebook), mas o processo é o mesmo:
-conversar com quem está mantendo o canal e pedir para ser adicionado.
+O Instagram é um rede social conhecida, por via de regra nós *SEMPRE* fazemos os 
+posts de divulgação da nossa programação, o primeiro post sendo um carrossel tendo 
+a programação de todos os dias, e durante o evento postando o cronograma *individual* 
+dos dias dos eventos.
+    - *DICA*: criar templates para esses posts diários adianta muito o trabalho, e deixa
+              a identidade visual do Instagram mais sólida.
 
+É importante fazer posts sobre as atividades, minicursos, palestras e hackathons, 
+levando em consideração os anos anteriores isso reflete bastante na adesão 
+das atividades.
+
+### Email
+
+Uma técnica que deu muito certo e foi elogiada nos feedbacks da SECCOM 2025, foi a 
+divulgação dos cronogramas diários pelo email pessoal.
+
+<img width="800" height="300" alt="image" src="https://github.com/user-attachments/assets/fe8d403f-ccfe-40b2-917e-9a274c0a5355" />
 
 Arte impressa
 -------------
