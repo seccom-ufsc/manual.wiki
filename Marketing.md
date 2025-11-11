@@ -161,3 +161,12 @@ Se precisar editar os nós (i.e. os diferentes pontos que você clicou para faze
 sua forma geométrica, tecle F2 e clique em qualquer um dos pontos (talvez você
 precise selecionar a forma antes). Perceba que você também pode, assim, editar
 o grau de curvatura de entrada e de saída delas.
+
+### Canva
+
+O Canva é uma ferramenta mais que útil e de fácil acesso aos demais participantes.
+Na SECCOM 2025 utilizamos o Canva para fazer os posts gerais, como os cronogramas e 
+divulgação das atividades. 
+
+**Importante:** Verificar os anos anteriores para ter uma ideia de como os posts 
+funcionaram. 
