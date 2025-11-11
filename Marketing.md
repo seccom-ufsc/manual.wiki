@@ -80,7 +80,8 @@ O Instagram é um rede social conhecida, por via de regra nós *SEMPRE* fazemos 
 posts de divulgação da nossa programação, o primeiro post sendo um carrossel tendo 
 a programação de todos os dias, e durante o evento postando o cronograma *individual* 
 dos dias dos eventos.
-    - *DICA*: criar templates para esses posts diários adianta muito o trabalho, e deixa
+    
+*DICA*: criar templates para esses posts diários adianta muito o trabalho, e deixa
               a identidade visual do Instagram mais sólida.
 
 É importante fazer posts sobre as atividades, minicursos, palestras e hackathons, 
