@@ -15,7 +15,12 @@ Marketing
    1. [Inkscape](#inkscape)
       1. [Fazendo desenhos com curvas](#fazendo-desenhos-com-curvas)
       2. [Adicionado preenchimento à forma](#adicionando-preenchimento-%C3%A0-forma)
-      3. [Editando a curva](#editando-a-curva)
+      3. [Editando a curva](#editando-a-curva).
+4. [Camisetas](#camisetas)
+   1. [Parte Visual](#parte-visual)
+
+
+
 
 Geral
 -----
@@ -80,8 +85,7 @@ O Instagram é um rede social conhecida, por via de regra nós *SEMPRE* fazemos 
 posts de divulgação da nossa programação, o primeiro post sendo um carrossel tendo 
 a programação de todos os dias, e durante o evento postando o cronograma *individual* 
 dos dias dos eventos.
-    
-*DICA*: criar templates para esses posts diários adianta muito o trabalho, e deixa
+> *DICA*: criar templates para esses posts diários adianta muito o trabalho, e deixa
               a identidade visual do Instagram mais sólida.
 
 É importante fazer posts sobre as atividades, minicursos, palestras e hackathons, 
@@ -170,3 +174,22 @@ divulgação das atividades.
 
 **Importante:** Verificar os anos anteriores para ter uma ideia de como os posts 
 funcionaram. 
+
+Camisetas
+-----------
+
+O processo da produção das camisetas se abre em vários processos, aqui no manual
+abordaremos duas frentes principais, a parte visual e a parte logística da compra.
+
+### Parte Visual
+
+Importante nessa etapa já termos a identidade visual da edição da SECCOM, como cores,
+elementos gráficos, e tema.
+
+> *DICA*: normalmente quando os posts são montados essa identidade visual se monta de forma
+mais fluída, os posts tem que seguir o tema escolhido pela SECCOM, então meio caminho já
+andado.
+
+A estampa da camiseta costuma demorar uns dias para ser montada, então é melhor já deixar essa
+estampa pronta nas primeiras semanas da SECCOM, mesmo que ainda não tenha verba suficiente para fazer
+a camiseta, quando essa verba surgir, a camiseta já vai estar pronta e só mandar para produção.
