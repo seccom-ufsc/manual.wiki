@@ -193,3 +193,10 @@ andado.
 A estampa da camiseta costuma demorar uns dias para ser montada, então é melhor já deixar essa
 estampa pronta nas primeiras semanas da SECCOM, mesmo que ainda não tenha verba suficiente para fazer
 a camiseta, quando essa verba surgir, a camiseta já vai estar pronta e só mandar para produção.
+
+Tem duas formas de fazer essa estampa, uma delas é contratando um designer e a outra é alguém da propria
+organização fazer a estampa.
+> *DICA:* Normalmente estudantes de Design fazem um preço bom, para conseguirem aumentar o portifólio,
+designer contratada na SECCOM 2025:
+
+> Sofia: 48 8414-0872
