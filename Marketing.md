@@ -117,6 +117,8 @@ contatos estão nas páginas da UFSC deles).
 - Há também uma página de [formatos e
   arquivos](https://iu.ufsc.br/2013/11/12/formatos-e-arquivos/) que eles
   trabalham.
+- Temos também a impressora do PET, que infelizmente só imprime em preto e branco, 
+  mas é mais que útil para imprimir os QRs code de presença nas atividades.
 
 Ferramentas
 -----------
