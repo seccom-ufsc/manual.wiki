@@ -13,9 +13,6 @@ Marketing
       1. [Imprensa Universitária](#imprensa-universit%C3%A1ria)
 3. [Ferramentas](#ferramentas)
    1. [Canva](#Canva)
-      1. [Fazendo desenhos com curvas](#fazendo-desenhos-com-curvas)
-      2. [Adicionado preenchimento à forma](#adicionando-preenchimento-%C3%A0-forma)
-      3. [Editando a curva](#editando-a-curva).
    2. [Figma](#Figma)
 4. [Camisetas](#camisetas)
    1. [Parte Visual](#parte-visual)
@@ -137,7 +134,7 @@ desenho vetorizado facilita muito).
 
 O Canva é uma ferramenta mais que útil e de fácil acesso aos demais participantes.
 Na SECCOM 2025 utilizamos o Canva para fazer os posts gerais, como os cronogramas e 
-divulgação das atividades. 
+divulgação das atividades. Criar templates para esquemas de cores e padrões utilizados na SECCOM facilita muito na criação dos posts e artes.
 
 **Importante:** Verificar os anos anteriores para ter uma ideia de como os posts 
 funcionaram. 
