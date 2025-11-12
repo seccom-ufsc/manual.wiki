@@ -140,7 +140,6 @@ divulgação das atividades. Criar templates para esquemas de cores e padrões u
 funcionaram. 
 
 ***
-https://drive.google.com/drive/folders/1hqq1AxoSx-o_kBQGIi9njDPwd8mYQS9T
 
 No drive da SECCOM é possível encontrar as logos dos patrocinadores, imagens usadas para a divulgação da SECCOM, e questões sobre a camiseta do evento.
 
