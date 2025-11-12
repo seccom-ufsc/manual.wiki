@@ -12,10 +12,11 @@ Marketing
    1. [Onde imprimir](#onde-imprimir)
       1. [Imprensa Universitária](#imprensa-universit%C3%A1ria)
 3. [Ferramentas](#ferramentas)
-   1. [Inkscape](#inkscape)
+   1. [Canva](#Canva)
       1. [Fazendo desenhos com curvas](#fazendo-desenhos-com-curvas)
       2. [Adicionado preenchimento à forma](#adicionando-preenchimento-%C3%A0-forma)
       3. [Editando a curva](#editando-a-curva).
+   2. [Figma](#Figma)
 4. [Camisetas](#camisetas)
    1. [Parte Visual](#parte-visual)
 
@@ -132,7 +133,7 @@ não vão guardar informações da estrutura das suas imagens vetoriais (ou vão
 tornar o gerenciamento delas mais difícil do que precisaria - coisa que um
 desenho vetorizado facilita muito).
 
-### Inkscape
+### Canva
 
 É recomendado fortemente utilizar o Inkscape: não somente ele é de graça, como
 faz um bom trabalho. Conhecendo alguns poucos comandos já é possível fazer um
