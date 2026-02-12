@@ -25,7 +25,7 @@ Ao solicitar o preenchimento, é crucial gerenciar as expectativas: a disponibil
 >
 > Respondam até [Data]."
 
-
+<br><br>
 
 ## Reserva de Salas e Laboratórios
 
