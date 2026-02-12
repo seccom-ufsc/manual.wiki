@@ -29,14 +29,15 @@ Ao solicitar o preenchimento, é crucial gerenciar as expectativas: a disponibil
 
 ## Reserva de Salas e Laboratórios
 
-**Pré-requisito:** Antes de solicitar qualquer reserva, tenha em mãos as **especificações técnicas** de cada atividade, a comissão de programação deverá.
+**Pré-requisito:** Antes de solicitar qualquer reserva, tenha em mãos as **especificações técnicas** de cada atividade, a comissão de programação deverá enviar isso.
 > *Exemplo:* Um minicurso pode exigir um software específico ou versão de SO que não está instalada por padrão nos laboratórios da UFSC.
 
-### 📍 INE (Salas, Labs e Auditórios)
-O processo interno costuma ser mais ágil através da tutoria.
+### INE (Salas, Labs e Auditórios)
+O processo interno costuma ser mais ágil através do professor tutor.
 * **Como fazer:** O Professor Tutor do PET tem permissão para realizar essas reservas. Basta repassar a ele a lista de salas, horários e especificações necessárias.
+> **Cuidado**: para abrir a sala no dia, tem que ter a permissão do professor, ele deve ir presencialmente retirar a chave.
 
-### 📍 CTC (Blocos A e B - "Blocos de Sala")
+### CTC (Blocos A e B - "Blocos de Sala")
 Este processo é externo e exige mais atenção aos detalhes burocráticos e técnicos.
 
 #### 1. Reserva Administrativa
