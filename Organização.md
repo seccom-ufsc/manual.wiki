@@ -25,6 +25,8 @@ Ao solicitar o preenchimento, é crucial gerenciar as expectativas: a disponibil
 >
 > Respondam até [Data]."
 
+
+
 ## Reserva de Salas e Laboratórios
 
 **Pré-requisito:** Antes de solicitar qualquer reserva, tenha em mãos as **especificações técnicas** de cada atividade, a comissão de programação deverá.
