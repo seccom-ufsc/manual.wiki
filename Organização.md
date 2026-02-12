@@ -37,20 +37,19 @@ O processo interno costuma ser mais ágil através do professor tutor.
 * **Como fazer:** O Professor Tutor do PET tem permissão para realizar essas reservas. Basta repassar a ele a lista de salas, horários e especificações necessárias.
 > **Cuidado**: para abrir a sala no dia, tem que ter a permissão do professor, ele deve ir presencialmente retirar a chave.
 
-### CTC (Blocos A e B - "Blocos de Sala")
+### CTC (Blocos A e B)
 Este processo é externo e exige mais atenção aos detalhes burocráticos e técnicos.
 
 #### 1. Reserva Administrativa
 * **Onde:** Coordenação do CTC (prédio acima da cantina "A Lanchonete").
 * **Procedimento:** É necessário preencher uma ficha de inscrição física para **cada sala**.
-* **Dica:** Embora seja possível consultar a disponibilidade no site da UFSC, o ideal é **conversar pessoalmente** com a equipe da coordenação sobre o evento ao entregar as fichas, para criar um relacionamento e garantir que entenderam a demanda.
+* **Dica:** Embora seja possível consultar a disponibilidade no site da UFSC, o ideal é conversar pessoalmente com a equipe da coordenação sobre o evento ao entregar as fichas, para criar um relacionamento e garantir que entenderam a demanda.
 
-#### 2. Validação Técnica (⚠️ Crítico)
+#### 2. Validação Técnica 
 * **Onde:** Sala dos Técnicos de TI do CTC (3º andar do prédio da Portaria/Segurança do CTC).
 * **Procedimento:** Após a reserva, você **deve** confirmar com o técnico se os laboratórios reservados possuem (ou suportam) o que foi pedido pelo ministrante da atividade.
 * **Atenção:** Não pule esta etapa. Já ocorreram problemas graves em edições anteriores por falta de alinhamento sobre a infraestrutura dos labs.
 
 ---
 
-### 💡 Dica de Organização
-A forma mais eficiente de lidar com a burocracia do CTC é listar todas as necessidades com antecedência e **fazer tudo em uma única viagem**. Isso evita o desgaste de ter que voltar várias vezes para resolver pendências de uma sala por vez.
+A forma mais eficiente de lidar com a burocracia do CTC é listar todas as necessidades com antecedência e fazer tudo em uma única viagem. Isso evita o desgaste de ter que voltar várias vezes para resolver pendências de uma sala por vez.
