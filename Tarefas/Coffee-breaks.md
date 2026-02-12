@@ -1,4 +1,4 @@
-##Contatos
+###Contatos
 - Entrar em contato com empresas e requisitar preços e se entregam no local
 - Fazer pedido com no mínimo uma semana de antecedência 
 - Pedir as entregas para no mínimo 15 minutos antes do coffee break
