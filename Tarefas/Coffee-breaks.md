@@ -1,4 +1,6 @@
-###Contatos
+Na Semana, uma pessoa deverá ser designada especificamente para lidar isso, ou seja, na escalação, todos os dias ela só fará isso!
+
+##Contatos
 - Entrar em contato com empresas e requisitar preços e se entregam no local
 - Fazer pedido com no mínimo uma semana de antecedência 
 - Pedir as entregas para no mínimo 15 minutos antes do coffee break
@@ -9,7 +11,7 @@
 - Deixar os refrigerantes na geladeira no dia anterior
 - Levar os refrigerantes no começo da organização do coffee break
 - Servir os refrigerantes apenas 5 minutos antes do fim da palestra
-- Levar copos, guardanapo e sacos de lixo
+- Levar copos, guardanapo e sacos de lixo, e um pano de chão para imprevistos.
 - Ter ao menos uma pessoa esperando pelos salgados com o dinheiro
 
 ##Pagamento
