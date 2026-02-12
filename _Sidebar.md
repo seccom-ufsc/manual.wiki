@@ -15,7 +15,7 @@ Manual da SECCOM
 - [Contatos](Contatos)
 - [Diretoria](Diretoria)
 - [Financeiro](Financeiro)
-- [Infraestrutura](Infraestrutura)
+- [Organização](Organização)
 - [Marketing](Marketing)
 
 ##### 📚 Suporte geral
