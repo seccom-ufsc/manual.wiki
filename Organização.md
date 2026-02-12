@@ -4,6 +4,8 @@
 - Utilizar um computador contendo os materiais da palestra;
 - Utilizar plaquinhas de tempo para avisar o palestrante.
 
+<br><br>
+
 ## Organização das Escalas
 
 **Equipe Recomendada:** 2 pessoas.
