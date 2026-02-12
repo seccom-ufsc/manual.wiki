@@ -29,7 +29,7 @@ Ao solicitar o preenchimento, é crucial gerenciar as expectativas: a disponibil
 
 Após isso, deve-se analisar as resposta e colocar na planilha de programação, e compartilhar com todos. Evite transferir as pessoas de horários após tudo estar pronto.
 
-* É essencial que todos possuam o mesmo tempo de contruição na escalação, em exeção da pessoa que ficará responsável pelos coffee breaks, que fará única e exclusivamente isso, no que se trata da escalação, é claro.
+* É essencial que todos possuam o mesmo tempo de contruição na escalação, em exeção da pessoa que ficará responsável pelos **coffee breaks**, que fará única e exclusivamente isso, no que se trata da escalação, é claro.
 
 <br><br>
 
