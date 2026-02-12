@@ -6,6 +6,26 @@
 
 <br><br>
 
+## Gestão de Reuniões
+É responsabilidade deste grupo ditar o ritmo de trabalho e garantir que o restante do PET esteja alinhado.
+
+### 1. Frequência das Reuniões
+A comissão deve definir e agendar as reuniões gerais de organização.
+* **Ritmo:** Normalmente começam quinzenais e tornam-se semanais (ou até mais frequentes) conforme a data do evento se aproxima.
+* **Agendamento:** Tentem manter um dia e horário fixos para facilitar a rotina dos membros. Isso deve estar no planejamento (planilha) do PET.
+
+### 2. Documentação (Atas)
+Para manter o histórico e evitar que decisões sejam esquecidas:
+* **Responsável:** A comissão deve designar um redator para a ata em **toda** reunião.
+* **Conteúdo:** A ata deve focar em *Deliberações* (o que foi decidido) e *To-Do List* (quem faz o quê e para quando).
+
+### 3. Acompanhamento e Engajamento
+O sucesso da semana depende da força de trabalho de todo o grupo.
+* É dever da organização monitorar a frequência dos petianos nas reuniões e nas atividades pré-evento.
+* A comissão não deve centralizar tarefas, mas sim garantir que quem pegou uma tarefa a entregue no prazo. Se um membro estiver ausente ou não entregando, a comissão deve intervir e conversar diretamente com ele.
+
+<br><br>
+
 ## Organização das Escalas
 
 **Equipe Recomendada:** 2 pessoas.
