@@ -15,7 +15,7 @@ SECCOM - Programação
 Sobre
 -----
 
-Essa frente é responsável por trazer atividades que não sejam a partir de patrocínios, ou seja, ir atras de professores/laboratórios interessados em participar da SECCOM. Também fica responsável por montar o cronograma de atividades juntamente com a frente de patrocínios.
+Cabe a esta fronte, contatar ministrantes de atividades, conversar com eles sobre o que precisam, avaliar se isso está de acordo com o evento, organizar o quadro de horários da semana do evento com as atividades aceitas, enviar as necessidade de salas e auditórios para a comissão de organização, oratórios interessados em participar da SECCOM. Também fica responsável por montar o cronograma de atividades juntamente com a frente de patrocínios.
 
 Dicas Gerais
 ------------
