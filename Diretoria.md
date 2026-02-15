@@ -1,11 +1,3 @@
-##Palestras
-- Testar o microfone com antecedência;
-- Arrumar a posição do projetor caso necessário;
-- Utilizar um computador contendo os materiais da palestra;
-- Utilizar plaquinhas de tempo para avisar o palestrante.
-
-<br><br>
-
 ## Gestão de Reuniões
 É responsabilidade deste grupo ditar o ritmo de trabalho e garantir que o restante do PET esteja alinhado.
 
@@ -49,33 +41,6 @@ Ao solicitar o preenchimento, é crucial gerenciar as expectativas: a disponibil
 
 Após isso, deve-se analisar as resposta e colocar na planilha de programação, e compartilhar com todos. Evite transferir as pessoas de horários após tudo estar pronto.
 
-* É essencial que todos possuam o mesmo tempo de contruição na escalação, em exeção da pessoa que ficará responsável pelos **coffee breaks**, que fará única e exclusivamente isso, no que se trata da escalação, é claro.
+* É essencial que todos possuam o mesmo tempo de contribuição na escalação, em exceção da pessoa que ficará responsável pelos **coffee breaks**, que fará única e exclusivamente isso, no que se trata da escalação, é claro.
 
 <br><br>
-
-## Reserva de Salas e Laboratórios
-
-**Pré-requisito:** Antes de solicitar qualquer reserva, tenha em mãos as **especificações técnicas** de cada atividade, a comissão de programação deverá enviar isso.
-> *Exemplo:* Um minicurso pode exigir um software específico ou versão de SO que não está instalada por padrão nos laboratórios da UFSC.
-
-### INE (Salas, Labs e Auditórios)
-O processo interno costuma ser mais ágil através do professor tutor.
-* **Como fazer:** O Professor Tutor do PET tem permissão para realizar essas reservas. Basta repassar a ele a lista de salas, horários e especificações necessárias.
-> **Cuidado**: para abrir a sala no dia, tem que ter a permissão do professor, ele deve ir presencialmente retirar a chave.
-
-### CTC (Blocos A e B)
-Este processo é externo e exige mais atenção aos detalhes burocráticos e técnicos.
-
-#### 1. Reserva Administrativa
-* **Onde:** Coordenação do CTC (prédio acima da cantina "A Lanchonete").
-* **Procedimento:** É necessário preencher uma ficha de inscrição física para **cada sala**.
-* **Dica:** Embora seja possível consultar a disponibilidade no site da UFSC, o ideal é conversar pessoalmente com a equipe da coordenação sobre o evento ao entregar as fichas, para criar um relacionamento e garantir que entenderam a demanda.
-
-#### 2. Validação Técnica 
-* **Onde:** Sala dos Técnicos de TI do CTC (3º andar do prédio da Portaria/Segurança do CTC).
-* **Procedimento:** Após a reserva, você **deve** confirmar com o técnico se os laboratórios reservados possuem (ou suportam) o que foi pedido pelo ministrante da atividade.
-* **Atenção:** Não pule esta etapa. Já ocorreram problemas graves em edições anteriores por falta de alinhamento sobre a infraestrutura dos labs.
-
----
-
-A forma mais eficiente de lidar com a burocracia do CTC é listar todas as necessidades com antecedência e fazer tudo em uma única viagem. Isso evita o desgaste de ter que voltar várias vezes para resolver pendências de uma sala por vez.
