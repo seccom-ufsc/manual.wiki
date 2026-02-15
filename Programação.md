@@ -1,4 +1,4 @@
-SECCOM - Contatos
+SECCOM - Programação
 ==========================
 
 Índice Rápido
@@ -15,10 +15,7 @@ SECCOM - Contatos
 Sobre
 -----
 
-Grupo responsável por contactar e manter informados os convidados da SECCOM.
-Deve manter os e-mails organizados e respondidos.
-Devido a confusão e concentração de trabalho, o grupo será quebrado em dois:
-Contatos empresariais e Contatos acadêmicos.
+Essa frente é responsável por trazer atividades que não sejam a partir de patrocínios, ou seja, ir atras de professores/laboratórios interessados em participar da SECCOM. Também fica responsável por montar o cronograma de atividades juntamente com a frente de patrocínios.
 
 Dicas Gerais
 ------------
@@ -40,10 +37,6 @@ Nesse e-mail mostramos nosso interesse na participação do palestrante e empres
 - **Breve propaganda**: informações para convencer o contatado que é uma boa
   ideia participar da SECCOM.
 
-#### Empresas
-
-- Informar pacotes, incluindo seus benefícios e valores de patrocínios.
-
 #### Palestrantes
 
 Veja no [template](#e-mails-(templates)) abaixo.
@@ -63,10 +56,6 @@ mandar mais uma mensagem e:
   - Mini-bio do palestrante;
   - Título da palestra;
   - Resumo da palestra.
-
-#### Empresas
-
-- Pedir Logo e manual de uso da Logo (caso exista).
 
 Respondendo E-mails
 -------------------
@@ -120,22 +109,13 @@ Dica: Copie a _checklist_ que você irá atuar para o seu
 [diário](https://gitlab.com/petcomp-ufsc/diario).
 
 Convidados:
-- [ ] Convite a professores e outros palestrantes, possivel resposta de
+- [ ] Convite a professores e outros interessados, possível resposta de
       confirmação do tema proposto;
-- [ ] Pedidos de informações dos palestrantes;
+- [ ] Enviar convite aos laboratórios da UFSC;
+- [ ] Pedidos de informações dos interessados;
 - [ ] Oferecimento de horários aos palestrantes e confirmação destes;
 - [ ] Confirmação de horários e locais para os convidados na semana anterior ao
       evento, reforçando a presença deles;
-- [ ] Na semana após ao evento, agradecimentos de participação e formulário de
-      feedback.
-
-Empresas:
-- [ ] Convite de participação para as empresas e apresentação dos pacotes;
-- [ ] Discussão e fechamento de pacotes;
-- [ ] Horários de palestras ou/e minicursos;
-- [ ] Solicitação de pagamentos e discussão de como estes vão ser efetuados;
-- [ ] Na semana anterior ao evento, lembrar locais e horários da participação da
-      empresa;
 - [ ] Na semana após ao evento, agradecimentos de participação e formulário de
       feedback.
 
@@ -145,13 +125,10 @@ Gerais:
 - [ ] Avisar professores para considerarem a SECCOM no planejamento do segundo
       semestre.
 
-
 How to
 ------
 
 - [ ] Enviar [emails para os palestrantes](#para-os-palestrantes)
-- [ ] Enviar [emails convidando as empresas](#para-as-empresas) a
-  patrocinar a SECCOM.
 - [ ] Enviar [emails para os professores do INE](#para-os-professores)
   convidando para participar da SECCOM.
 
@@ -206,6 +183,11 @@ _**TODO**_
 \*\*estabelecer: se não for alguém que a gente disse "pode vir meu querido"
   confirmar: se for alguém tipo melissa que a gente diz "pode vir meu querido"
 
-### Para as empresas
+Montando o Cronograma 
+-----------------------
 
-_**TODO**_
+Uma das partes mais importantes da SECCOM é o cronograma das suas atividades, uma coisa importante é levar em consideração que o nosso eventos é destinado aos estudantes de Ciência da Computação e Sistemas de Informação, se fazendo necessário a priorização dos horários tarde/noite.
+
+A comunicação com a frente de patrocínios se faz indispensável aqui, as empresas e os demais participantes precisam ter seus horários o quanto antes, para evitar a perda de informações e interessante que os líderes das frentes fiquem responsáveis por essas comunicações.
+
+Utilizar a planilha de cronograma de 2025 como modelo.
