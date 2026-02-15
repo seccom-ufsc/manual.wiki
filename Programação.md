@@ -190,4 +190,4 @@ Uma das partes mais importantes da SECCOM é o cronograma das suas atividades, u
 
 A comunicação com a frente de patrocínios se faz indispensável aqui, as empresas e os demais participantes precisam ter seus horários o quanto antes, para evitar a perda de informações e interessante que os líderes das frentes fiquem responsáveis por essas comunicações.
 
-Utilizar a planilha de cronograma de 2025 como modelo.
+> Utilizar a planilha de cronograma de 2025 como modelo.
