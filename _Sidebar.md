@@ -12,11 +12,12 @@ Manual da SECCOM
 
 ##### 📚 Frontes:
 
-- [Contatos](Contatos)
 - [Diretoria](Diretoria)
-- [Financeiro](Financeiro)
-- [Organização](Organização)
+- [Patrocínios](Patrocínios)
+- [Programação](Programação)
+- [Infraestrutura](Infraestrutura)
 - [Marketing](Marketing)
+- [Financeiro](Financeiro)
 
 ##### 📚 Suporte geral
 
