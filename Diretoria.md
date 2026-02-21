@@ -44,3 +44,7 @@ Após isso, deve-se analisar as resposta e colocar na planilha de programação,
 * É essencial que todos possuam o mesmo tempo de contribuição na escalação, em exceção da pessoa que ficará responsável pelos **coffee breaks**, que fará única e exclusivamente isso, no que se trata da escalação, é claro.
 
 <br><br>
+
+## Envio dos Certificados
+
+TODO by Aninha
