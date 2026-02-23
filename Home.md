@@ -13,6 +13,7 @@ Até a edição 2018, todas as SECCOMs foram organizadas pelo PET - Informática
 (<https://pet.inf.ufsc.br>). A partir da edição 2019, a Comissão Organizadora tornou-se
 independente, sendo criada por membros recomendados pelo CALICO e CASIN, tendo
 ainda membros do PET participando como _staffs_.
+Em 2025, os membro do PET reviveram o manual, para deixar mais claro os objetivos e resultados da SECCOM.
 
 O Drive da SECCOM
 -----------------
