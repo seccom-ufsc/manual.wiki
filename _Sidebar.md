@@ -17,7 +17,6 @@ Manual da SECCOM
 - [Programação](Programação)
 - [Infraestrutura](Infraestrutura)
 - [Marketing](Marketing)
-- [Financeiro](Financeiro)
 
 ##### 📚 Suporte geral
 
