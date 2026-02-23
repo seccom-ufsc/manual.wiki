@@ -3,9 +3,9 @@ Muitas empresas só aceitam assinar um contrato de patrocínio quando está vinc
 
 Sobre o período de vigência do projeto, o período apresentado deve contemplar tanto o início das negociações com patrocínio quanto um prazo adicional de pelo menos dois meses após a realização do evento,  para a utilização dos valores ( os recursos devem ser utilizados estritamente dentro deste período, não sendo permitida a realização de reembolsos por parte da FEESC – uma alternativa é aumentar o período de vigência do projeto, que pode ser alterado a qualquer momento). Também é necessário indicar na aba de Financiamento/Forma de Financiamento ( do formulário do projeto) a opção do Tipo IV. 
 
-* **DICA 1:**: Envie o rascunho do projeto do SIGPEX para a FEESC antes do INE aprová-lo, pois eles verificam se está tudo nos conformes.
+* **DICA 1:** Envie o rascunho do projeto do SIGPEX para a FEESC antes do INE aprová-lo, pois eles verificam se está tudo nos conformes.
 
-* **DICA 2:**: A FEESC, o Centro de Ensino e o Departamento pegam uma porcentagem do valor do patrocínio para eles, da FEESC não tem como fugir, mas é possível conseguir a isenção das outras duas instituições dependente de autorização prévia, sendo necessária uma manifestação formal de concordância por parte dessas instâncias, aprovando a dispensa do ressarcimento. 
+* **DICA 2:** A FEESC, o Centro de Ensino e o Departamento pegam uma porcentagem do valor do patrocínio para eles, da FEESC não tem como fugir, mas é possível conseguir a isenção das outras duas instituições dependente de autorização prévia, sendo necessária uma manifestação formal de concordância por parte dessas instâncias, aprovando a dispensa do ressarcimento. 
 
 
 
@@ -18,4 +18,4 @@ Ou também, se as empresas aceitarem através de um CPF (a vantagem é que não 
 Aqui estão os nomes de algumas empresas que já patrocinaram nosso evento para que possam entrar em contato novamente caso necessário: 
 Doutor-IE
 EloGroup
-DOOOR****
+DOOOR
