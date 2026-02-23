@@ -12,7 +12,7 @@ Manual da SECCOM
 
 ##### 📚 Frontes:
 
-- [Diretoria](Diretoria)
+- [Gestão](Gestão)
 - [Patrocínios](Patrocínios)
 - [Programação](Programação)
 - [Infraestrutura](Infraestrutura)
