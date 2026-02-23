@@ -13,7 +13,7 @@ Exemplo do documento de abertura do projeto de extensão no SIGPEX: [SECCOM 2025
 ## Contrato
 Os contratos podem ser feitos pela FEESC com base nessas informações: [Informações para formalização do contrato](https://drive.google.com/file/d/1eZGtI0jldKeR1V8C75PS5CBKLtLjObY-/view?usp=sharing)
 
-Ou também, se as empresas aceitarem através de um CPF (a vantagem é que não precisamos pagar a porcentagem da FEESC e podemos ter uma agilidade quanto o acesso ao dinheiro) segue um modelo: [Contrato Exemplo](https://docs.google.com/document/d/e/2PACX-1vRBlankv-a69wTnKJSXREKAvuT5ahl9MlkLqEgdY1vAyDXHPPSBQ9UbOFd_fPJQho8rcBgIsMOiRDNq/pub)
+Ou também, se as empresas aceitarem através de um CPF (a vantagem é que não precisamos pagar a porcentagem da FEESC e podemos ter uma agilidade quanto o acesso ao dinheiro) segue um modelo: [Contrato Exemplo](https://drive.google.com/file/d/1wTkaqUeYsV0zgGoVSfo5dV_zE4kAG-BU/view?usp=drive_link)
 
 
 ## Patrocinadores passados
