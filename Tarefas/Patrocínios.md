@@ -18,6 +18,6 @@ Ou também, se as empresas aceitarem através de um CPF (a vantagem é que não 
 
 ## Patrocinadores passados
 Aqui estão os nomes de algumas empresas que já patrocinaram nosso evento para que possam entrar em contato novamente caso necessário: 
-Doutor-IE
-EloGroup
-DOOOR
+* Doutor-IE
+* EloGroup
+* DOOOR
