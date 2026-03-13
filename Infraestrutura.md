@@ -53,3 +53,25 @@ Na Semana, uma pessoa deverá ser designada especificamente para lidar isso, ou 
 - Caso a empresa queira pagar diretamente deve-se passar os dados (conta, valor) nescessários
 - Caso a empresa queira usar um serviço de coffee break próprio devemos assistir na organização e com as informações necessárias
 - Pedir notas fiscais para cada coffee break
+
+O Site
+---------------
+
+O Site da Seccom é o lugar onde centraliza todas as informações do evento. O site deve conter:
+ - A os dias em que a Seccom acontece
+ - Quem serão os palestrantes
+ - O Calendário da semana detalhando os eventos
+
+### O Repositório
+O Repositório do site pode ser encontrado [aqui](https://github.com/seccom-ufsc/seccom-ufsc.github.io). A branch principal será usada como template e deve ser criado branch's separadas para uso no evento.
+
+### Principais Mudanças que devem ser feitas
+- Título, resumo e datas da home
+- Calendário da programação
+- Carrossel de palestrantes
+- Formulários de eventos
+- Imagens dos Patrocinadores
+- Cores e decorações gerais
+
+### O Calendário da Programação
+O Calendário da programação é editado através de uma integração com um calendário do google através da lib `FullCalendar`.
