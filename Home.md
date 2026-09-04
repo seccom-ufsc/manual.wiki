@@ -19,7 +19,7 @@ Cada membro participa de exatamente uma fronte por vez. Isso não é burocracia:
 
 ## Mudanças na organização
 
-Até a edição de 2018, todas as SECCOMs foram organizadas pelo PET - Informática (<https://pet.inf.ufsc.br>). A partir de 2019, a Comissão Organizadora passou a ser formada por membros recomendados pelo CALICO e pelo CASIN, com o PET atuando como *staff*. Em 2025, os membros do PET revisitaram este manual para deixar mais claros os objetivos e resultados esperados de cada etapa.
+Até a edição de 2018, todas as SECCOMs foram organizadas pelo PET - Informática (<https://pet.inf.ufsc.br>). A partir de 2019, a Comissão Organizadora passou a ser formada por membros recomendados pelo CALICO e pelo CASIN, com o PET atuando como *staff*. Isso mudou em algum momento novamente pois agora apenas o PET organiza, permitindo voluntários para a organização. Em 2025, os membros do PET revisitaram este manual para deixar mais claros os objetivos e resultados esperados de cada etapa.
 
 ## O Drive da SECCOM
 
